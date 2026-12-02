@@ -6,118 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Colorado Symphony
 X-WR-TIMEZONE:America/Denver
 BEGIN:VEVENT
-UID:3ebcefe9-3fe6-5ffb-a586-dc03843e8e32
-DTSTAMP:20261130T232204Z
-DTSTART;TZID=America/Denver:20261101T143000
-DTEND;TZID=America/Denver:20261101T163000
-SUMMARY:Día de los Muertos Celebration
-DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
-LOCATION:Boettcher Concert Hall\, Denver\, CO
-URL:https://coloradosymphony.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:dfc6162a-e4b1-577c-a36e-54c828ed5dfa
-DTSTAMP:20261130T232204Z
-DTSTART;TZID=America/Denver:20261106T193000
-DTEND;TZID=America/Denver:20261106T213000
-SUMMARY:Mozart Requiem with Gemma New & the Colorado Symphony Chorus
-DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
-LOCATION:Boettcher Concert Hall\, Denver\, CO
-URL:https://coloradosymphony.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:0b59e033-ae28-520e-8e54-e93a877618b4
-DTSTAMP:20261130T232204Z
-DTSTART;TZID=America/Denver:20261107T193000
-DTEND;TZID=America/Denver:20261107T213000
-SUMMARY:Mozart Requiem with Gemma New & the Colorado Symphony Chorus
-DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
-LOCATION:Boettcher Concert Hall\, Denver\, CO
-URL:https://coloradosymphony.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:d32ea2ad-7b98-527d-8da9-64572f3ee02b
-DTSTAMP:20261130T232204Z
-DTSTART;TZID=America/Denver:20261108T130000
-DTEND;TZID=America/Denver:20261108T150000
-SUMMARY:Mozart Requiem with Gemma New & the Colorado Symphony Chorus
-DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
-LOCATION:Boettcher Concert Hall\, Denver\, CO
-URL:https://coloradosymphony.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:c34096ad-4835-57f8-8b1b-fe2741783edd
-DTSTAMP:20261130T232204Z
-DTSTART;TZID=America/Denver:20261113T193000
-DTEND;TZID=America/Denver:20261113T213000
-SUMMARY:Andrew McMahon with the Colorado Symphony
-DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
-LOCATION:Boettcher Concert Hall\, Denver\, CO
-URL:https://coloradosymphony.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:14c63d63-df2e-570b-bd9b-581f3666e7dc
-DTSTAMP:20261130T232204Z
-DTSTART;TZID=America/Denver:20261114T193000
-DTEND;TZID=America/Denver:20261114T213000
-SUMMARY:Andrew McMahon with the Colorado Symphony
-DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
-LOCATION:Boettcher Concert Hall\, Denver\, CO
-URL:https://coloradosymphony.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:476124d7-e1e8-55c5-80eb-f7b06d0b7d31
-DTSTAMP:20261130T232204Z
-DTSTART;TZID=America/Denver:20261120T193000
-DTEND;TZID=America/Denver:20261120T213000
-SUMMARY:Elgar Cello Concerto & Dvorák Symphony No. 7 with Peter Oundjian
-DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
-LOCATION:Boettcher Concert Hall\, Denver\, CO
-URL:https://coloradosymphony.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:735f0061-475b-5a45-bd05-620bda688840
-DTSTAMP:20261130T232204Z
-DTSTART;TZID=America/Denver:20261121T193000
-DTEND;TZID=America/Denver:20261121T213000
-SUMMARY:Elgar Cello Concerto & Dvorák Symphony No. 7 with Peter Oundjian
-DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
-LOCATION:Boettcher Concert Hall\, Denver\, CO
-URL:https://coloradosymphony.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:154a404f-aa50-5b38-9181-78d8ca1fc9d3
-DTSTAMP:20261130T232204Z
-DTSTART;TZID=America/Denver:20261122T130000
-DTEND;TZID=America/Denver:20261122T150000
-SUMMARY:Elgar Cello Concerto & Dvorák Symphony No. 7 with Peter Oundjian
-DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
-LOCATION:Boettcher Concert Hall\, Denver\, CO
-URL:https://coloradosymphony.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:c0c33c09-5dc9-5fef-a4de-58da74e45f66
-DTSTAMP:20261130T232204Z
-DTSTART;TZID=America/Denver:20261127T193000
-DTEND;TZID=America/Denver:20261127T213000
-SUMMARY:Home Alone in Concert
-DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
-LOCATION:Boettcher Concert Hall\, Denver\, CO
-URL:https://coloradosymphony.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:4f4c972b-2636-5c1c-9003-a0624318819c
-DTSTAMP:20261130T232204Z
-DTSTART;TZID=America/Denver:20261128T193000
-DTEND;TZID=America/Denver:20261128T213000
-SUMMARY:Home Alone in Concert
-DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
-LOCATION:Boettcher Concert Hall\, Denver\, CO
-URL:https://coloradosymphony.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
 UID:0cc3c771-571c-59fb-9a2f-6e7068e96e8a
-DTSTAMP:20261130T232204Z
+DTSTAMP:20261202T075646Z
 DTSTART;TZID=America/Denver:20261129T143000
 DTEND;TZID=America/Denver:20261129T163000
 SUMMARY:Home Alone in Concert
@@ -127,7 +17,7 @@ URL:https://coloradosymphony.org/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:d4353eb1-5af7-59dc-b1df-4e7557fb4b5b
-DTSTAMP:20261130T232204Z
+DTSTAMP:20261202T075646Z
 DTSTART;TZID=America/Denver:20261202T193000
 DTEND;TZID=America/Denver:20261202T213000
 SUMMARY:Celtic Woman: Silver Bells Christmas Tour 2026
@@ -137,10 +27,130 @@ URL:https://coloradosymphony.org/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:527693c1-4308-502a-99ed-e90e6d8d3519
-DTSTAMP:20261130T232204Z
+DTSTAMP:20261202T075646Z
 DTSTART;TZID=America/Denver:20261205T193000
 DTEND;TZID=America/Denver:20261205T213000
 SUMMARY:A Classical Christmas
+DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
+LOCATION:Boettcher Concert Hall\, Denver\, CO
+URL:https://coloradosymphony.org/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:3cba276c-b18f-5ca3-b59f-5db1566ed5af
+DTSTAMP:20261202T075646Z
+DTSTART;TZID=America/Denver:20261206T130000
+DTEND;TZID=America/Denver:20261206T150000
+SUMMARY:A Classical Christmas
+DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
+LOCATION:Boettcher Concert Hall\, Denver\, CO
+URL:https://coloradosymphony.org/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:794a412a-db9d-5dcc-9b3e-d18bace91025
+DTSTAMP:20261202T075646Z
+DTSTART;TZID=America/Denver:20261211T193000
+DTEND;TZID=America/Denver:20261211T213000
+SUMMARY:A Colorado Christmas
+DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
+LOCATION:Boettcher Concert Hall\, Denver\, CO
+URL:https://coloradosymphony.org/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:0c520b03-bdb8-55a7-8bd9-489cdc1770a3
+DTSTAMP:20261202T075646Z
+DTSTART;TZID=America/Denver:20261212T143000
+DTEND;TZID=America/Denver:20261212T163000
+SUMMARY:A Colorado Christmas
+DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
+LOCATION:Boettcher Concert Hall\, Denver\, CO
+URL:https://coloradosymphony.org/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:914b48a8-47a8-53b8-8c87-410be574c0b9
+DTSTAMP:20261202T075646Z
+DTSTART;TZID=America/Denver:20261212T180000
+DTEND;TZID=America/Denver:20261212T200000
+SUMMARY:A Colorado Christmas
+DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
+LOCATION:Boettcher Concert Hall\, Denver\, CO
+URL:https://coloradosymphony.org/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:6c43bf05-2e61-52fb-8613-3d11e2b6998b
+DTSTAMP:20261202T075646Z
+DTSTART;TZID=America/Denver:20261213T130000
+DTEND;TZID=America/Denver:20261213T150000
+SUMMARY:A Colorado Christmas
+DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
+LOCATION:Boettcher Concert Hall\, Denver\, CO
+URL:https://coloradosymphony.org/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:128058c5-c9de-573b-b728-0aee10912d26
+DTSTAMP:20261202T075646Z
+DTSTART;TZID=America/Denver:20261216T193000
+DTEND;TZID=America/Denver:20261216T213000
+SUMMARY:John Denver - A Rocky Mountain Christmas
+DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
+LOCATION:Boettcher Concert Hall\, Denver\, CO
+URL:https://coloradosymphony.org/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:fd083164-0a99-5cb0-9a87-da1b3d39ae8e
+DTSTAMP:20261202T075646Z
+DTSTART;TZID=America/Denver:20261217T190000
+DTEND;TZID=America/Denver:20261217T210000
+SUMMARY:Holiday Brass
+DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
+LOCATION:Boettcher Concert Hall\, Denver\, CO
+URL:https://coloradosymphony.org/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:ede34139-bf08-5f55-b34b-6133c34da5d3
+DTSTAMP:20261202T075646Z
+DTSTART;TZID=America/Denver:20261219T193000
+DTEND;TZID=America/Denver:20261219T213000
+SUMMARY:Too Hot to Handel: A Gospel Messiah
+DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
+LOCATION:Boettcher Concert Hall\, Denver\, CO
+URL:https://coloradosymphony.org/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:6da1490a-46ac-57ec-8aae-f993eb1e57e9
+DTSTAMP:20261202T075646Z
+DTSTART;TZID=America/Denver:20261220T143000
+DTEND;TZID=America/Denver:20261220T163000
+SUMMARY:Too Hot to Handel: A Gospel Messiah
+DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
+LOCATION:Boettcher Concert Hall\, Denver\, CO
+URL:https://coloradosymphony.org/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:42822a28-10d7-5ee1-97a2-6164ff23b63d
+DTSTAMP:20261202T075646Z
+DTSTART;TZID=America/Denver:20261222T190000
+DTEND;TZID=America/Denver:20261222T210000
+SUMMARY:Disney’s The Muppet Christmas Carol in Concert
+DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
+LOCATION:Boettcher Concert Hall\, Denver\, CO
+URL:https://coloradosymphony.org/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:9460fdf4-93da-5f3a-839d-d9bd5c01952f
+DTSTAMP:20261202T075646Z
+DTSTART;TZID=America/Denver:20261223T190000
+DTEND;TZID=America/Denver:20261223T210000
+SUMMARY:Disney’s The Muppet Christmas Carol in Concert
+DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
+LOCATION:Boettcher Concert Hall\, Denver\, CO
+URL:https://coloradosymphony.org/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:5644955d-7713-5504-b605-6f7db8f0b8d1
+DTSTAMP:20261202T075646Z
+DTSTART;TZID=America/Denver:20261231T183000
+DTEND;TZID=America/Denver:20261231T203000
+SUMMARY:A Night in Vienna
 DESCRIPTION:Colorado Symphony. Source: https://coloradosymphony.org/calendar/
 LOCATION:Boettcher Concert Hall\, Denver\, CO
 URL:https://coloradosymphony.org/calendar/
